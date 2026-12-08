@@ -49,10 +49,10 @@ Then call `publish` with the project's id, and follow what its reply says:
 
 The upload commands. Put `upload_url` in place of `UPLOAD_URL`, inside the single quotes, and change nothing else:
 
-- In a git repository (sends the files git tracks, plus new ones that aren't ignored):
+- In a git repository (sends the files git tracks, plus new ones that aren't ignored, never `.env` files):
 
   ```sh
-  git ls-files -z --cached --others --exclude-standard | tar --null -T - -czf - | curl -sS --fail-with-body -X POST -H 'Content-Type: application/gzip' --data-binary @- 'UPLOAD_URL'
+  git ls-files -z --cached --others --exclude-standard -- . ':(exclude,glob)**/.env' ':(exclude,glob)**/.env.*' | tar --null -T - -czf - | curl -sS --fail-with-body -X POST -H 'Content-Type: application/gzip' --data-binary @- 'UPLOAD_URL'
   ```
 
 - Otherwise (sends the folder, without what's listed):
