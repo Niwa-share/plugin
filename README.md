@@ -16,7 +16,7 @@ Niwa puts the apps and sites you make with AI on the web, at `your-project.niwa.
 
 The plugin has no hooks, scripts or local programs, and downloads nothing to run. When you publish a project folder (in Claude Code, Codex or Cowork), your AI tool packs the folder with `tar` and uploads it with `curl` to a one-time link from Niwa. Both commands are written out in the `get-started` skill; Niwa only supplies the link. Your AI tool then checks with Niwa until the app is live.
 
-Publishing from a folder also writes a `NIWA.md` file in your project, and adds a line pointing to it in its `AGENTS.md` or `CLAUDE.md` (making an `AGENTS.md` if there's neither). It tells later sessions, in any AI tool, which Niwa project this is and how the app is built. Niwa sends a fresh one at each publish.
+After publishing from a folder, the AI offers to save a `NIWA.md` file in your project, and a line pointing to it in its `AGENTS.md` or `CLAUDE.md`. It writes them only if you say yes. The file tells later sessions, in any AI tool, which Niwa project this is and how the app is built.
 
 ## What it sends, and where
 
