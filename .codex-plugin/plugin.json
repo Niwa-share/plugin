@@ -1,6 +1,6 @@
 {
   "name": "niwa",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Publish the web apps you make with AI to a private niwa.app address, and look after them: versions, logs and sharing.",
   "author": {
     "name": "Mooji, Inc.",
@@ -96,7 +96,7 @@
         "demo_recording_url": "https://home.niwa.app/videos/chatgpt-full.mp4"
       },
       "publication": {
-        "release_notes": "Niwa now teaches the AI how to build for it (how_to_build_on_niwa), keeps a NIWA.md in the project's folder so later sessions know the app, and asks which project to publish to instead of guessing."
+        "release_notes": "Niwa no longer writes files in your project on its own: it offers to save a NIWA.md, and adds it only if you say yes. It asks which project to publish to instead of guessing."
       }
     }
   },
